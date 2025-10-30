@@ -1,0 +1,22 @@
+body{
+    background-color: salmon;
+    background-image: url(https://media.gettyimages.com/id/938773984/photo/japanese-restaurant-showcase-with-fresh-salmon.jpg?s=612x612&w=gi&k=20&c=fJMfS2zAjrHhBWUweCMFxSe_ZLnOKDH3dpHsQKDtCRo=);
+color: salmon;
+}
+
+h1{
+    font-family: fantasy;
+}
+.sashimi{
+    background-color: aquamarine;
+    padding: 50px;
+    margin: 120px;
+}
+
+.sashimi p{
+    color: navy;
+}
+
+h1:hover{
+    color: lightseagreen;
+}
